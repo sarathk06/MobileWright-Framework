@@ -1,0 +1,7 @@
+node_modules/
+builds/
+test-results/
+playwright-report/
+mobilewright-report/
+*.apk
+*.ipa
